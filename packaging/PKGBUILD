@@ -1,7 +1,7 @@
 # Pacote Arch/CachyOS para 64Gram (Telegram Desktop não-oficial)
 # pkgname=64gram
 pkgname=64gram
-pkgver=1.2.10
+pkgver=1.2.14
 pkgrel=1
 pkgdesc="Unofficial desktop version of Telegram messaging app"
 arch=(x86_64)
@@ -30,7 +30,7 @@ sha256sums=(
 	'731431e47a5bc91c697d25c3a54fe7ba004752f5b66e0f282c47588ff7a314e6'
 	'3fb1400c7dc9bbc3b5cb3ffedcbf4a9b09c53e28b57a7ff33a8a6b9048864090'
 	'e297771c75bd2f81d637a3234f83568be62092f67d16946be23895fa92fa7119'
-	'b28d930436faaee63428f82275a3407e5a6c291ad12a14225bf4e0e9c3844889'
+	'779dc63caa180c1a7f20e9990d48c46c106bdc6fbde939be5c58b5c3816d7896'
 )
 
 package() {

@@ -4,7 +4,7 @@
 name: "64gram"
 arch: "amd64"
 platform: "linux"
-version: "1.2.10"
+version: "1.2.14"
 section: "net"
 priority: "optional"
 maintainer: "LucianoSkx"

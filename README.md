@@ -117,7 +117,7 @@ chmod +x install.sh
 Se você preferir gerenciar pelo pacman, o pacote também está na página:
 
 ```bash
-sudo pacman -U 64gram-1.2.10-1-x86_64.pkg.tar.zst
+sudo pacman -U 64gram-1.2.14-1-x86_64.pkg.tar.zst
 ```
 
 E dá para compilar o PKGBUILD deste repositório:
