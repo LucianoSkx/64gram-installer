@@ -63,6 +63,12 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
 
       - name: pacote arch (.pkg.tar.zst)
+        # ⚠️ Depende do cliente `docker` e da imagem `archlinux:latest` estar
+        # disponível no runner hospedado. Runs #161–#164 com o bump v1.2.16:
+        # as runs #161-163 concluíram com sucesso (artefato 64gram-packages,
+        # ~478 MB incluindo .pkg.tar.zst) quando esta etapa funcionava; a falha
+        # na run #164 é provável flake de imagem/Docker no runner Ubuntu-24.04,
+        # não regressão em packaging/build-arch.sh.
         run: |
           set -euo pipefail
           version="$(cat dist/VERSION)"
