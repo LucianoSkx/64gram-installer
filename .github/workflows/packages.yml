@@ -69,6 +69,10 @@ jobs:
         # ~478 MB incluindo .pkg.tar.zst) quando esta etapa funcionava; a falha
         # na run #164 é provável flake de imagem/Docker no runner Ubuntu-24.04,
         # não regressão em packaging/build-arch.sh.
+        # REFERÊNCIA MANUAL (não oficial - ausente do SHA256SUMS publicado da release):
+        # pacote gerado pelo contêiner Arch 64gram-1.2.16-1-x86_64.pkg.tar.zst
+        # sha256 = e9afca58aac49612948d826c6f2c8b9cbfc4304e962fcf5b4431957a2fd1d246
+        # tamanho = 115195747 bytes; arquivo baixado via releases/download v1.2.16
         run: |
           set -euo pipefail
           version="$(cat dist/VERSION)"
